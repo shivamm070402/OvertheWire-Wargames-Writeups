@@ -79,21 +79,21 @@ The following table tracks progression through Bandit challenges, from Level 0 t
 
 | Level | Challenge | Main Concept / Skills | Status |
 |---:|---|---|---|
-| 00 | Level 0 → 1 | SSH connection, basic file reading (`cat`) | 🟩 |
-| 01 | Level 1 → 2 | Reading files with special names (`./-`) | 🟩 |
-| 02 | Level 2 → 3 | Handling filenames containing spaces | 🟩 |
-| 03 | Level 3 → 4 | Hidden files and directories (`ls -la`) | 🟩 |
-| 04 | Level 4 → 5 | File identification (`file`) | 🟩 |
-| 05 | Level 5 → 6 | Advanced file searching (`find`) | 🟩 |
-| 06 | Level 6 → 7 | System-wide file searching and permissions | 🟩 |
-| 07 | Level 7 → 8 | Searching file contents (`grep`) | 🟩 |
-| 08 | Level 8 → 9 | Sorting and duplicate detection (`sort`, `uniq`) | 🟩 |
-| 09 | Level 9 → 10 | Extracting readable strings (`strings`) | 🟩 |
-| 10 | Level 10 → 11 | Base64 encoding and decoding | ⬜ |
-| 11 | Level 11 → 12 | ROT13 substitution cipher | ⬜ |
-| 12 | Level 12 → 13 | Hexdump and layered decompression | ⬜ |
-| 13 | Level 13 → 14 | SSH private keys and authentication | ⬜ |
-| 14 | Level 14 → 15 | Netcat and localhost networking | ⬜ |
+| 00 | [Level 0 → 1](./Levels/level-00-to-01.md) | SSH connection, basic file reading (`cat`) | 🟩 |
+| 01 | [Level 1 → 2](./Levels/level-01-to-02.md) | Reading files with special names (`./-`) | 🟩 |
+| 02 | [Level 2 → 3](./Levels/level-02-to-03.md) | Handling filenames containing spaces | 🟩 |
+| 03 | [Level 3 → 4](./Levels/level-03-to-04.md) | Hidden files and directories (`ls -la`) | 🟩 |
+| 04 | [Level 4 → 5](./Levels/level-04-to-05.md) | File identification (`file`) | 🟩 |
+| 05 | [Level 5 → 6](./Levels/level-05-to-06.md) | Advanced file searching (`find`) | 🟩 |
+| 06 | [Level 6 → 7](./Levels/level-06-to-07.md) | System-wide file searching and permissions | 🟩 |
+| 07 | [Level 7 → 8](./Levels/level-07-to-08.md) | Searching file contents (`grep`) | 🟩 |
+| 08 | [Level 8 → 9](./Levels/level-08-to-09.md) | Sorting and duplicate detection (`sort`, `uniq`) | 🟩 |
+| 09 | [Level 9 → 10](./Levels/level-09-to-10.md) | Extracting readable strings (`strings`) | 🟩 |
+| 10 | [Level 10 → 11](./Levels/level-10-to-11.md) | Base64 encoding and decoding | 🟩 |
+| 11 | [Level 11 → 12](./Levels/level-11-to-12.md) | ROT13 substitution cipher | 🟩 |
+| 12 | [Level 12 → 13](./Levels/level-12-to-13.md) | Hexdump and layered decompression | 🟩 |
+| 13 | [Level 13 → 14](./Levels/level-13-to-14.md) | SSH private keys and authentication | 🟩 |
+| 14 | [Level 14 → 15](./Levels/level-14-to-15.md) | Netcat and localhost networking | 🟩 |
 | 15 | Level 15 → 16 | SSL/TLS and OpenSSL | ⬜ |
 | 16 | Level 16 → 17 | Port scanning and service enumeration | ⬜ |
 | 17 | Level 17 → 18 | File comparison (`diff`) | ⬜ |
